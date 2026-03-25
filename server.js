@@ -39,4 +39,6 @@ app.get('/productos', async (req, res) => {
     }
 });
 
-app.listen(3000, () => console.log('Servidor corriendo'));
+app.listen(3000, '0.0.0.0', () => {
+    console.log('Servidor público corriendo');
+});
